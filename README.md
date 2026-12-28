@@ -3,8 +3,11 @@
 - Create React app - npm create vite@latest netflix-gpt
 - Configured Tailwind
 - Header
+- routing of App
 - Login Form
 - Sign Up Form
+- Form Validation
+- useRef Hook
 
 # Features
 
