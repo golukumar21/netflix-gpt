@@ -2,6 +2,9 @@
 
 - Create React app - npm create vite@latest netflix-gpt
 - Configured Tailwind
+- Header
+- Login Form
+- Sign Up Form
 
 # Features
 
