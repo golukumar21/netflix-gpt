@@ -16,6 +16,8 @@
 - Implemented Sign Out
 - Update Profile
 - Fetch from TMDB Movies
+- BugFix: Sign up user displayNAme and profile picture update
+- BugFix: if the user is not logged in Redirect/browser to Login Page and vice-versa
 
 # Features
 
