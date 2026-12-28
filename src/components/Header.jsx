@@ -13,10 +13,7 @@ const Header = () => {
   const user = useSelector((store) => store.user);
   const handleSignOut = () => {
     signOut(auth)
-      .then(() => {
-        // Sign-out successful.
-        navigate("/");
-      })
+      .then(() => {})
       .catch((error) => {
         // An error happened.
         console.log(error);
@@ -36,8 +33,7 @@ const Header = () => {
             photoURL: photoURL,
           }),
         );
-        navigate;
-        ("/browse");
+        navigate("/browse");
       } else {
         // User is signed out
         dispatch(removeUser());
@@ -45,6 +41,7 @@ const Header = () => {
       }
     });
   }, []);
+
   return (
     <>
       <div
