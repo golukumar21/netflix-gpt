@@ -8,7 +8,7 @@ const useTopRatedMovies = () => {
 
   const getTopRatedMovies = async () => {
     const data = await fetch(
-      "https://api.themoviedb.org/3/movie/top_rated?page=1",
+      "https://api.themoviedb.org/3/movie/top_rated?page=3",
       API_OPTIONS,
     );
 
