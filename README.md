@@ -29,6 +29,7 @@
 - Update store with trailer video data
 - Embedded the Youtube video and make it autoplay and mute
 - Tailwind Classes to make Main Container look better
+- Build Secondary Component
 
 # Features
 

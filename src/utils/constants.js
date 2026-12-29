@@ -12,3 +12,5 @@ export const API_OPTIONS = {
       "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmNTA3M2EzMmE4YzZhNmU0NDQwMDNlOWMxODBmYWJiMiIsIm5iZiI6MTc5ODUyODMyMy4wNzMsInN1YiI6IjZiMzM1ZDQzOTg3NDE2ZTE2OTAzY2EwNSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.oHf_yAQr6VvV2PVT7Efl-wUYiE8NNMBjm2PAEnfmmcA",
   },
 };
+
+export const IMG_CDN_URL = "https://image.tmdb.org/t/p/w780/";
