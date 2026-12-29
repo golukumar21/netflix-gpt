@@ -20,6 +20,15 @@
 - BugFix: if the user is not logged in Redirect/browser to Login Page and vice-versa
 - Unsubscribed to the onAuthStateChanged callback
 - Add hardcoded values to the constants file
+- Register TMDB API & Create an app & get access token
+- Get Data from TMDB now playing moview list API
+- Custom Hook for No Playing Movies
+- Create movieSlice
+- Update Strore with movies data
+- Planning for MainContainer and SecondaryContainer
+- Update store with trailer video data
+- Embedded the Youtube video and make it autoplay and mute
+- Tailwind Classes to make Main Container look better
 
 # Features
 

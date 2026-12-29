@@ -3,3 +3,12 @@ export const LOGO =
 
 export const USER_AVATAR =
   "https://avatars.githubusercontent.com/u/17178773?v=4";
+
+export const API_OPTIONS = {
+  method: "GET",
+  headers: {
+    accept: "application/json",
+    Authorization:
+      "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmNTA3M2EzMmE4YzZhNmU0NDQwMDNlOWMxODBmYWJiMiIsIm5iZiI6MTc5ODUyODMyMy4wNzMsInN1YiI6IjZiMzM1ZDQzOTg3NDE2ZTE2OTAzY2EwNSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.oHf_yAQr6VvV2PVT7Efl-wUYiE8NNMBjm2PAEnfmmcA",
+  },
+};
