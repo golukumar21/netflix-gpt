@@ -32,7 +32,11 @@
 - Build Secondary Component
 - Build Movie List
 - Build Movie Card
-- TMDB
+- TMDB Image CDN URL
+- Made the Browse page better with Tailwind CSS
+- usePopularMovies Custom Hook
+- useTopRatedMovies Custom Hook
+- useUpcomingMovies Custom Hook
 
 # Features
 
