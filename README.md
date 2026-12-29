@@ -30,6 +30,9 @@
 - Embedded the Youtube video and make it autoplay and mute
 - Tailwind Classes to make Main Container look better
 - Build Secondary Component
+- Build Movie List
+- Build Movie Card
+- TMDB
 
 # Features
 
